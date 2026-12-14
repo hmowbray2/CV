@@ -42,14 +42,9 @@
 
 \cvevent{Software Engineer}{Lloyds Banking Group}{2024 -- current}{Edinburgh}
 \begin{itemize}
-  \item Deployed a pension transfer tracker into production with over 10,000 customer uses in the first month.
-  \item Presented to the Engineering Leadership Team including the CIO of Scottish Widows.
-  \item % TODO: confirm/adjust — built and maintained services running on Kubernetes, provisioning cloud infrastructure with Terraform on Google Cloud.
-  Built and maintained containerised services on Kubernetes, using Terraform to provision and manage supporting Google Cloud infrastructure.
-  \item % TODO: confirm/adjust — tailor to your actual AI/agent work at Lloyds
-  Contributed to internal AI agent tooling, including retrieval-augmented generation (RAG) systems for enterprise use cases.
-  \item % TODO: confirm/adjust — add a scale/ownership bullet, e.g. team size, services owned, on-call, etc.
-  Collaborated across cross-functional teams to design and deliver scalable, testable full-stack features from requirements through to production.
+  \item Built a pension transfer tracker (React, TypeScript, Node.js) showing customers each stage of their transfer into Scottish Widows, working across the full stack and deploying to production. Used over 10,000 times in its first month, reducing contact-centre calls asking for transfer updates.
+  \item Led the infrastructure build for SupportAI, a customer-facing AI agent on the Scottish Widows public support page that answers pension queries from a RAG database of embedded pension content.
+  \item Wrote the Terraform for SupportAI's GCP estate: a GKE namespace in a shared cluster with egress rules to Cloud Run, Cloud SQL (Postgres), Vertex AI Agent Engine, Secret Manager, Cloud Storage and BigQuery.
   \item Lead a team of four engineers, representing the team in daily cross-team lead catch-ups and holding sign-off responsibility for release documentation ahead of production deployments.
 \end{itemize}
 
@@ -57,21 +52,13 @@
 \cvsection{Projects}
 
 
-\cvevent{Folio}{Personal Project}{2026}{}
-\begin{itemize}
-  \item Building a white-labelled RAG-powered chatbot SaaS product for UK accountancy practices, architected across three services (API, UI, docs) on a lean, cost-constrained stack.
-  \item Integrated Clerk auth, Stripe billing, Pinecone vector search and Voyage AI embeddings with Claude for retrieval-augmented chat.
-\end{itemize}
+\cvevent{Booking System UI}{Dales Cycles Workshop - Freelance}{2025 -- current}{}
+Built the customer-facing UI from scratch for an online repair-slot booking system for a bike workshop, using React, TypeScript and Vite. Integrated it with the existing .NET API and Postgres database, including setting the API up locally and contributing a CORS fix to it. Now helping build an EPOS system for the same client.
 
 \divider
 
-\cvevent{Booking System UI}{Dales Cycles Workshop - Freelance}{2025}{}
-React + TypeScript UI built from scratch with Vite, integrating with a .NET API and Postgres DB.
-
-\divider
-
-\cvevent{Octobot}{Personal Project}{2024}{}
-Python + Playwright bot deployed to Google Cloud using Cloud Run and Cloud Scheduler.
+\cvevent{Food Facts Friends Website}{Volunteer Contributor}{2025}{}
+Built the contact page, including the enquiry form and card layout, for \href{https://www.foodfactsfriends.org.uk/}{foodfactsfriends.org.uk}, the website of a Penicuik community food hub. Written in React and TypeScript (Vite), with changes merged through reviewed pull requests.
 
 
 
@@ -84,7 +71,8 @@ Python + Playwright bot deployed to Google Cloud using Cloud Run and Cloud Sched
 
 \cvevent{PhD Researcher}{University of Glasgow}{2022 -- 2024}{Glasgow}
 \begin{itemize}
-  \item Focused on Python automation for semiconductor mask design, improving workflow throughput.
+  \item Wrote Python scripts to generate semiconductor mask layouts from parameters, replacing manual drawing in CAD and cutting layout time from days to minutes.
+  \item Left in 2024 to pursue a career in software engineering.
 \end{itemize}
 
 \divider
@@ -97,7 +85,7 @@ Python + Playwright bot deployed to Google Cloud using Cloud Run and Cloud Sched
 
 \cvsection{Achievements}
 \begin{itemize}
-  \item Lead the winning team at the Lloyds Reboot Hackathon — London 2025
+  \item Led the winning team at the Lloyds Reboot Hackathon — London 2025, with a swipe-to-discover web app and AI chat for Lloyds products.
   \item Emerging Talent in Tech — Women's ConnecTech (Shortlisted)
   \item Game Changers Awards — Nominated for 2 awards
 \end{itemize}
